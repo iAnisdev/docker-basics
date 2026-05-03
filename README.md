@@ -7,7 +7,7 @@ be well-documented to ensure anyone can come in and easily learn.
 
 ## Application architecture
 
-![image](https://github.com/docker/getting-started-todo-app/assets/313480/c128b8e4-366f-4b6f-ad73-08e6652b7c4d)
+![image](./architecture.png)
 
 
 This sample application is a simple React frontend that receives data from a
@@ -29,7 +29,7 @@ To spin up the project, simply install Docker Desktop and then run the following
 commands:
 
 ```
-git clone https://github.com/docker/getting-started-todo-app
+git clone https://github.com/iAnisdev/docker-basics
 cd getting-started-todo-app
 docker compose up --watch
 ```
